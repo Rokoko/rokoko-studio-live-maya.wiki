@@ -28,7 +28,7 @@ https://github.com/Rokoko/Maya-Demo-Project
 
 ## Installation
 
-* Download the plugin: `link`
+* Download the [plugin](https://www.rokoko.com/integrations/3d-character-animation-in-maya#Section-Integrations-download)
 * In Maya go to Windows -> Settings/Preferences -> Plug-in Manager
 ![](https://github.com/Rokoko/rokoko-studio-live-maya/raw/master/images/openPluginManager.png)
 * Browse downloaded mll
